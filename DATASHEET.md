@@ -3,15 +3,15 @@
 Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 
-## Motivation
-- **Purpose:** to train and evaluate language identification for short Lebanese messages, where
-  people switch between Arabic script, Arabizi (Lebanese Arabic in Latin letters and digits),
-  French and English, often inside one message.
-- **Created by:** Jason Bader and Imad El Murr, for the course project.
+## In five lines
+- **Source:** messages written by volunteers for this project, through an online form.
+- **Consent and licence:** consent was required to fill in the form. The data is under CC BY 4.0.
+- **Size:** 578 messages from 28 writers, 9 to 50 messages each.
+- **Labelling:** we read every message and labelled the language it contains, not the one the form asked for.
+- **Main limitation:** few writers, mostly aged 18 to 27 and mostly from Mount Lebanon.
 
-## Composition
-- **Size:** 578 messages from 28 volunteer writers (9 to 50 messages per writer).
-- **File:** `data/messages.csv`, UTF-8, one message per row.
+## The file
+`data/messages.csv`, UTF-8, one message per row.
 
 | Column | Meaning |
 | --- | --- |
@@ -19,9 +19,7 @@ Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 | `text` | The message as the volunteer typed it |
 | `label` | Language of the content: `arabic`, `arabizi`, `english`, `french` or `mixed` |
 | `prompt_tag` | The language the form asked for |
-| `writer` | Anonymous writer id (`vol_01` to `vol_28`) |
-
-- **Labels:**
+| `writer` | Anonymous writer id, `vol_01` to `vol_28` |
 
 | Label | Messages |
 | --- | --- |
@@ -31,29 +29,30 @@ Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 | French | 83 |
 | Arabic script | 55 |
 
-- **No personal data:** writers are identified only by an anonymous id. No names, phone
-  numbers or emails are kept.
-
 ## Collection
-- Volunteers filled in an online form that asked them to write everyday messages in a given
-  language (Arabic script, Arabizi, French, English, or a mix), as they would text a friend.
-- Every volunteer gave consent for the messages to be used and shared under CC BY 4.0.
+The form described an everyday situation and a language, for example "[FR] Say the queue is very
+long". Volunteers answered as they would text a friend.
 
 ## Labelling and cleaning
-- The label describes what was actually written, not what the form asked for. The two
-  disagree for 89 messages, which were relabelled by reading them. For example, one volunteer
-  wrote every answer in Arabizi whatever the prompt asked.
-- 4 rows that contained no real message in any language were removed.
-- At load time, the code lowercases the text, replaces emojis with spaces and drops links
-  (`clean_text` in `arabizi/data.py`). The CSV itself keeps the raw text.
+- A message is Mixed when it combines two of the four languages. One English or French word inside
+  an Arabizi message is enough.
+- 89 of the 578 labels differ from the requested language. One volunteer accounts for 37 of them:
+  they answered almost every prompt in Arabizi.
+- We removed 4 answers that contained no language: one was only laughter and three were typed on the
+  wrong keyboard layout.
+- The CSV keeps the raw text. `clean_text` in `arabizi/data.py` lowercases it, replaces emoji with
+  spaces and drops links when the data is loaded.
 
-## Intended use and limits
-- **Intended use:** research and teaching on language identification and code-switching.
-- **Splits:** always split by writer, never by message, so a model is tested on people it has
-  never seen (`WriterSplitter` in `arabizi/data.py`).
-- **Limits:** the writers are few, mostly young and mostly Beirut-based, so the data does not
-  represent every Lebanese region, age group or way of writing Arabizi. Messages were written
-  for a form, not taken from real chats. Arabic script and French are the smallest classes.
+## Privacy
+We do not store names, phone numbers or emails of the writers. A few messages mention a first name
+or a place inside the text, because the volunteers wrote it there.
+
+## Using the data
+- Split by writer, never by message, so that a model is tested on people it has not seen
+  (`WriterSplitter` in `arabizi/data.py`).
+- The messages answer prompts, so they are more alike than real chats.
+- The labels were not checked with a measured agreement between two annotators.
+- Arabic script and French are the smallest classes.
 
 ## Licence
-CC BY 4.0. Cite the repository when you use the data.
+CC BY 4.0. Please cite this repository if you use the data.
