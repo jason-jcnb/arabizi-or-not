@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 results/checkpoints/
 **/confusion_*.pt
+.idea/
+.pytest_cache/
