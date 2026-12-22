@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""Turns the list of result dictionaries into tables and a learning curve figure"""
+"""Turns the list of result dictionaries into tables and a learning curve figure."""
 import os
 import statistics
 
@@ -27,7 +27,7 @@ class Summary:
         return table
 
     def splice_gains(self, metric="f1_mixed"):
-        """{(model, mixed_size): gain in points} = spliced mean minus notspliced mean, x 100"""
+        """{(model, mixed_size): gain in points} = spliced mean minus non-spliced mean, x 100."""
         means, gains = self.mean_std(metric), {}
         for (model, size, spliced), (mean, _) in means.items():
             if spliced and (model, size, False) in means:

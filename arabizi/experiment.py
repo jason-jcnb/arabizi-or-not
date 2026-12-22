@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""The full experiment: leave writers out crossvalidation, with and without splicing, over seeds"""
+"""The full experiment: leave-writers-out cross-validation, with and without splicing, over seeds."""
 import csv
 import os
 import random
@@ -15,7 +15,7 @@ from .models import CNNModel, MajorityModel, NaiveBayesModel, ScriptRuleModel
 
 
 class Experiment:
-    """Runs every configuration and keeps one result dictionary per (model, Mixed size, splicing, seed)"""
+    """Runs every configuration and keeps one result dictionary per (model, Mixed size, splicing, seed)."""
 
     def __init__(self, data_path, output_dir, seeds=(0, 1, 2), folds=5, mixed_sizes=(15, 30, 60, None),
                  models=("majority", "script_rule", "naive_bayes", "char_cnn"), epochs=40,
@@ -65,7 +65,7 @@ class Experiment:
             train = self.__cap_mixed(train, size, seed)
             train, val = self.__splitter.split_off(train, self.__validation_writers, seed + fold)
             if model_name != "char_cnn":
-                train = train + val                     
+                train = train + val
             if spliced:
                 train = train + SpliceAugmentation(seed * 100 + fold).augment(train)
             model = self.__build(model_name, seed)
@@ -98,7 +98,7 @@ class Experiment:
 
     @staticmethod
     def __cap_writers(messages, writer_cap):
-        """Optional robustness check. keep at most writer_cap messages per writer   """
+        """Optional robustness check: keeps at most writer_cap messages per writer."""
         if writer_cap is None:
             return messages
         by_writer = {}
@@ -118,7 +118,10 @@ class Experiment:
         return [m for m in messages if m.label != "mixed"] + mixed
 
     def __seam_controls(self, test_messages, seed):
-        """Seam test: splice two messages of the same language. A model that answers Mixed has learned the join itself, not the change of language"""
+        """Seam test: splices two messages of the same language.
+
+        A model that answers Mixed has learned the join itself, not the change of language.
+        """
         rng, splicer = random.Random(seed), SpliceAugmentation(seed)
         controls = {}
         for language in ("arabizi", "english", "french"):
@@ -140,7 +143,7 @@ class Experiment:
             writer.writerows(self.__results)
 
     def train_demo_models(self, mixed_size=15, seed=0):
-        """Trains the two demo CNNs (without / with splicing) on all writers and saves them with torch.save"""
+        """Trains the two demo CNNs (without / with splicing) on all writers and saves them with torch.save."""
         train = self.__cap_mixed(self.__messages, mixed_size, seed)
         train, val = self.__splitter.split_off(train, self.__validation_writers, seed)
         paths = {}

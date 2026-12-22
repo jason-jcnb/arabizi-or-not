@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""data augmentation, which is building synthetic Mixed messages by splicing."""
+"""Data augmentation: builds synthetic Mixed messages by splicing."""
 import random
 from abc import ABC, abstractmethod
 
@@ -8,18 +8,18 @@ from .data import Message
 
 
 class Augmentation(ABC):
-    """takes training messages and returns new synthetic ones"""
+    """Takes training messages and returns new synthetic ones."""
 
     @abstractmethod
     def augment(self, messages):
-        """returns a list of new message objects   """
+        """Returns a list of new Message objects."""
 
 
 class SpliceAugmentation(Augmentation):
-    """joins a fragment of an Arabizii message with a fragment of an English or French one.
+    """Joins a fragment of an Arabizi message with a fragment of an English or French one.
 
-    the shapeshapes are arabizi + foreign, foreign + Arabizi, or Arabizi + foreign + Arabizi.
-    The number of spliced messages is the mean size of the non mixed classes, unless an amount is given.
+    The shapes are Arabizi + foreign, foreign + Arabizi, or Arabizi + foreign + Arabizi.
+    The number of spliced messages is the mean size of the non-Mixed classes, unless an amount is given.
     """
 
     def __init__(self, seed, amount=None, middle_probability=0.2):
@@ -48,7 +48,7 @@ class SpliceAugmentation(Augmentation):
         return " ".join(second_words + first_words)
 
     def __fragment(self, text):
-        """A random run of consecutive words covering at least half of the message."""
+        """A random run of consecutive words covering about half of the message or more."""
         words = text.split()
         if len(words) <= 1:
             return words

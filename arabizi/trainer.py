@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""Training loop for the character CNN: mini batches, validation every epoch, best checkpoint on disk"""
+"""Training loop for the character CNN: mini-batches, validation every epoch, best checkpoint on disk."""
 import torch
 from torch import nn
 from torch.utils.data import DataLoader
@@ -18,7 +18,7 @@ class Trainer:
         self.__seed = seed
 
     def train(self, network, train_dataset, val_dataset):
-        """Trains in place and reloadds the best epoch (by validation macro F1), returns the history"""
+        """Trains in place, reloads the best epoch (by validation macro F1) and returns the history."""
         generator = torch.Generator().manual_seed(self.__seed)
         train_loader = DataLoader(train_dataset, batch_size=self.__batch_size, shuffle=True,
                                   collate_fn=pad_collate, generator=generator)

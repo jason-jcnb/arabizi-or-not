@@ -1,6 +1,6 @@
-# Arabizi or Not? Language Identification for Lebanese CodeSwitched Messages
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""Unit tests. run from the project foldr with:  pytest"""
+"""Unit tests. Run from the project folder with:  pytest"""
 import os
 
 import pytest

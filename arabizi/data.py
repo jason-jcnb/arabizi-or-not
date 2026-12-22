@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""Loading and cleaning and tokenizing the volunteer messages."""
+"""Loads, cleans and tokenizes the volunteer messages."""
 import csv
 import random
 import torch
@@ -16,7 +16,7 @@ def is_emoji(char):
 
 
 def clean_text(text):
-    """lowercase and replaceing emoji with spaces, drop links and collapse whitespace."""
+    """Lowercases, replaces emoji with spaces, drops links and collapses whitespace."""
     without_emoji = "".join(" " if is_emoji(char) else char for char in text)
     words = without_emoji.lower().strip().split()
     words = [word for word in words if not word.startswith("http")]
@@ -24,7 +24,7 @@ def clean_text(text):
 
 
 class Message:
-    """One volunteer message with its label and writer"""
+    """One volunteer message with its label and writer."""
 
     def __init__(self, text, label, writer, prompt_tag=""):
         self.__text = text
@@ -64,7 +64,7 @@ def load_messages(path):
     return messages
 
 class Tokenizer:
-    """Maps characters to integer indices and back, Index 0 is padding, 1 is unknown."""
+    """Maps characters to integer indices and back. Index 0 is padding, 1 is unknown."""
 
     def __init__(self, max_length=150, min_count=2):
         self.__max_length = max_length
@@ -107,7 +107,7 @@ class Tokenizer:
 
 
 class MessageDataset(Dataset):
-    """PyTorch dataset. each item is (character indices, label index)."""
+    """PyTorch dataset. Each item is (character indices, label index)."""
 
     def __init__(self, messages, tokenizer):
         label_index = {label: index for index, label in enumerate(LABELS)}
@@ -122,7 +122,7 @@ class MessageDataset(Dataset):
 
 
 def pad_collate(batch):
-    """Pads a batch of variable length sequences into one (N, L) tensor"""
+    """Pads a batch of variable-length sequences into one (N, L) tensor."""
     sequences, targets = zip(*batch)
     longest = max(len(sequence) for sequence in sequences)
     inputs = torch.full((len(sequences), longest), PAD_INDEX, dtype=torch.long)
@@ -132,13 +132,13 @@ def pad_collate(batch):
 
 
 def encode_batch(texts, tokenizer):
-    """Encodes raw cleaned texts into a padded (N, L) tensor for prediction."""
+    """Encodes cleaned texts into a padded (N, L) tensor for prediction."""
     sequences = [torch.tensor(tokenizer.encode(text), dtype=torch.long) for text in texts]
     inputs, _ = pad_collate([(sequence, 0) for sequence in sequences])
     return inputs
 
 class WriterSplitter:
-    """ggroups messages by writer so that no writer is ever in two splits"""
+    """Groups messages by writer so that no writer is ever in two splits."""
 
     def __init__(self, messages):
         self.__by_writer = {}
@@ -150,7 +150,7 @@ class WriterSplitter:
         return sorted(self.__by_writer)
 
     def folds(self, number_of_folds, seed):
-        """Yields (train messages, test messages) for leave writers out crossvalidation."""
+        """Yields (train messages, test messages) for leave-writers-out cross-validation."""
         writers = self.writers
         random.Random(seed).shuffle(writers)
         groups = [set(writers[fold::number_of_folds]) for fold in range(number_of_folds)]
@@ -160,7 +160,7 @@ class WriterSplitter:
             yield self.__collect(train_writers), self.__collect(test_writers)
 
     def split_off(self, messages, number_of_writers, seed):
-        """splits a list of messages into (rest, held out) by writer,"""
+        """Splits a list of messages into (rest, held out) by writer."""
         by_writer = {}
         for message in messages:
             by_writer.setdefault(message.writer, []).append(message)

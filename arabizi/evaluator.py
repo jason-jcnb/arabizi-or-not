@@ -1,6 +1,6 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
-"""Metrics computed with tensor operations: confusion matrix and perclass F1 and macro F1."""
+"""Metrics computed with tensor operations: confusion matrix, per-class F1 and macro F1."""
 import torch
 
 from .data import LABELS
@@ -25,7 +25,7 @@ class Evaluator:
 
     @staticmethod
     def f1_from_confusion(confusion):
-        """Per class F1 as a (K,) tensor. A class never predicted or never present gets 0"""
+        """Per-class F1 as a (K,) tensor. A class never predicted or never present gets 0."""
         confusion = confusion.float()
         true_positives = confusion.diag()
         precision = true_positives / confusion.sum(dim=0).clamp(min=1)
@@ -38,7 +38,7 @@ class Evaluator:
         return self.f1_from_confusion(self.confusion_matrix(true, predicted)).mean().item()
 
     def evaluate(self, true_labels, predicted_labels):
-        """Returns a dictionary with F1 per class and macro F1 and the confusion matrix"""
+        """Returns a dictionary with per-class F1, macro F1 and the confusion matrix."""
         confusion = self.confusion_matrix(self.to_tensor(true_labels), self.to_tensor(predicted_labels))
         f1 = self.f1_from_confusion(confusion)
         scores = {f"f1_{label}": f1[index].item() for index, label in enumerate(self.__labels)}

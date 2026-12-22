@@ -2,7 +2,7 @@
 # Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """Models behind one interface: fit(train, val) and predict(texts).
 
-The experiment code only ever calls these two methods, so it never needs to know which model it is running"""
+The experiment code only ever calls these two methods, so it never needs to know which model it is running."""
 import math
 import random
 from abc import ABC, abstractmethod
@@ -16,19 +16,19 @@ class Model(ABC):
     @property
     @abstractmethod
     def name(self):
-        """Short name used in result tables"""
+        """Short name used in result tables."""
 
     @abstractmethod
     def fit(self, train_messages, val_messages=None):
-        """Learns from a list of Message objects"""
+        """Learns from a list of Message objects."""
 
     @abstractmethod
     def predict(self, texts):
-        """Takes cleaned texts nd returns one label per text"""
+        """Takes cleaned texts and returns one label per text."""
 
 
 class MajorityModel(Model):
-    """Always predicts the most frequent training label"""
+    """Always predicts the most frequent training label."""
 
     def __init__(self):
         self.__majority = None
@@ -49,7 +49,7 @@ class MajorityModel(Model):
 
 
 class ScriptRuleModel(Model):
-    """hand written rules on the alphabet and a few spelling clues, Needs no training"""
+    """Hand-written rules on the alphabet and a few spelling clues. Needs no training."""
 
     __ARABIZI_DIGITS = set("2356789")
     __FRENCH_LETTERS = set("éèêàçùâîôûœë")
@@ -83,9 +83,9 @@ class ScriptRuleModel(Model):
     def __is_arabizi_word(self, word):
         has_letter = any(char.isalpha() for char in word)
         return has_letter and bool(set(word) & self.__ARABIZI_DIGITS)
-    
+
 class NaiveBayesModel(Model):
-    """Multinomial Naive Bayes over character ngrams (1 to 4) with add alpha smoothing"""
+    """Multinomial Naive Bayes over character n-grams (1 to 4) with add-alpha smoothing."""
 
     def __init__(self, alpha=0.1, max_n=4):
         self.__alpha = alpha
@@ -135,13 +135,12 @@ class NaiveBayesModel(Model):
         return [padded[i:i + n] for n in range(1, self.__max_n + 1) for i in range(len(padded) - n + 1)]
 
 
-
-
-
 class CharCNN(nn.Module):
-    """embedding, three 1D convolutions (widths 3, 4, 5), masked max pooling, linear layer.
+    """Embedding, three 1D convolutions (widths 3, 4, 5), masked max pooling, linear layer.
 
-    shapes: input (N, L) integers -> embeddings (N, L, E) -> (N, E, L) -> each convolution (N, F, L) -> max over the real characters (N, F) -> concatenated (N, 3F) -> logits (N, C) """
+    Shapes: input (N, L) integers -> embeddings (N, L, E) -> (N, E, L) -> each convolution (N, F, L)
+    -> max over the real characters (N, F) -> concatenated (N, 3F) -> logits (N, C).
+    """
 
     def __init__(self, vocabulary_size, embedding_dim=64, filters=128, widths=(3, 4, 5),
                  classes=len(LABELS), dropout=0.3):
@@ -154,18 +153,18 @@ class CharCNN(nn.Module):
 
     def forward(self, inputs):
         length = inputs.size(1)
-        mask = (inputs != PAD_INDEX).unsqueeze(1)                
-        embedded = self.embedding(inputs).transpose(1, 2)         
+        mask = (inputs != PAD_INDEX).unsqueeze(1)
+        embedded = self.embedding(inputs).transpose(1, 2)
         pooled = []
         for convolution in self.convolutions:
-            features = torch.relu(convolution(embedded))[:, :, :length]     
-            features = features.masked_fill(~mask, float("-inf"))           
-            pooled.append(features.max(dim=2).values)                       
-        return self.output(self.dropout(torch.cat(pooled, dim=1)))        
+            features = torch.relu(convolution(embedded))[:, :, :length]
+            features = features.masked_fill(~mask, float("-inf"))
+            pooled.append(features.max(dim=2).values)
+        return self.output(self.dropout(torch.cat(pooled, dim=1)))
 
 
 class CNNModel(Model):
-    """wraps CharCNN: builds the vocabulary, trains with Trainer, predicts with softmax + argmax"""
+    """Wraps CharCNN: builds the vocabulary, trains with Trainer, predicts with softmax and argmax."""
 
     def __init__(self, evaluator, checkpoint_path, seed=0, epochs=40):
         self.__evaluator = evaluator
@@ -195,7 +194,7 @@ class CNNModel(Model):
         return self
 
     def predict_probabilities(self, texts):
-        """(N, C) tensor of class probabilities"""
+        """(N, C) tensor of class probabilities."""
         self.__network.eval()
         with torch.no_grad():
             return torch.softmax(self.__network(encode_batch(texts, self.__tokenizer)), dim=1)
@@ -220,4 +219,3 @@ class CNNModel(Model):
         model.__network.load_state_dict(checkpoint["state_dict"])
         model.__network.eval()
         return model
-
