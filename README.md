@@ -11,6 +11,8 @@ single-language ones, then test on writers the model has never seen.
 
 ![Demo: the CNN without splicing answers French, the one with splicing answers Mixed](demo/screenshot.png)
 
+*The demo's web interface was made with the help of an AI tool. The models and predictions it shows come from our own code and training.*
+
 ## Results
 
 5-fold cross-validation by writer, 28 writers, mean of 3 seeds. Our goal was a gain of at least
