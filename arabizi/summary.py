@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """Turns the list of result dictionaries into tables and a learning curve figure"""
 import os
 import statistics

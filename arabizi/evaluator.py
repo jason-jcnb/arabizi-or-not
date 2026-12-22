@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """Metrics computed with tensor operations: confusion matrix and perclass F1 and macro F1."""
 import torch
 

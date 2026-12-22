@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """data augmentation, which is building synthetic Mixed messages by splicing."""
 import random
 from abc import ABC, abstractmethod

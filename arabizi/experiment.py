@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """The full experiment: leave writers out crossvalidation, with and without splicing, over seeds"""
 import csv
 import os

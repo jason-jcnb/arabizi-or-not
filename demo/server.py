@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """demo web servver: loads both saved CNNs with torch.load and serves the page.
 Run from the project folder:  uvicorn demo.server:app --port 8000
 then open http://localhost:8000

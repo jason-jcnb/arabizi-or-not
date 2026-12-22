@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """Training loop for the character CNN: mini batches, validation every epoch, best checkpoint on disk"""
 import torch
 from torch import nn

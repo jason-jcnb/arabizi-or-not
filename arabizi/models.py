@@ -1,3 +1,5 @@
+# Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
+# Programming for AI and ML, USJ ESIB. Authors: Jason Bader, Imad El Murr
 """Models behind one interface: fit(train, val) and predict(texts).
 
 The experiment code only ever calls these two methods, so it never needs to know which model it is running"""
