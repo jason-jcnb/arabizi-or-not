@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabizi or Not? Live Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #15211d; --paper: #f4f5f1; --card: #ffffff; --muted: #6b7570; --line: #e3e6e1;
+    --accent: #0b7a5c;
+    --arabic: #c2410c; --arabizi: #0b7a5c; --english: #2563eb; --french: #7c3aed; --mixed: #db2777;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--paper); color: var(--ink); }
+  header { background: var(--ink); color: var(--paper); padding: 36px 24px 72px; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; letter-spacing: 2px; color: #6fd3ae; font-weight: 600; }
+  h1 { font-family: "Space Grotesk", Arial, sans-serif; font-size: 44px; margin: 8px 0 6px; }
+  header p { color: #c9d8d2; margin: 0; max-width: 640px; line-height: 1.5; }
+  main { margin-top: -44px; padding: 0 24px 48px; }
+  .input { background: var(--card); border-radius: 14px; padding: 20px; box-shadow: 0 8px 24px rgba(21,33,29,.08); }
+  label { font-weight: 600; font-size: 14px; color: var(--muted); }
+  textarea { width: 100%; height: 84px; margin-top: 8px; font: 20px/1.4 Inter, Arial, sans-serif; padding: 12px 14px;
+             border: 2px solid var(--line); border-radius: 10px; resize: vertical; color: var(--ink); }
+  textarea:focus { outline: none; border-color: var(--accent); }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .examples button { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 7px 14px;
+                     font: 14px Inter, Arial, sans-serif; cursor: pointer; color: var(--ink); }
+  .examples button:hover { border-color: var(--accent); color: var(--accent); }
+  .banner { margin: 20px 0 0; padding: 14px 18px; border-radius: 12px; font-weight: 500; transition: background .2s; }
+  .banner.agree { background: #e7efe9; color: var(--ink); }
+  .banner.disagree { background: #fde7f1; color: #9d174d; }
+  .models { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+  @media (max-width: 700px) { .models { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border-radius: 14px; padding: 22px; box-shadow: 0 8px 24px rgba(21,33,29,.06);
+          border-top: 5px solid #9aa39e; }
+  .card.splice { border-top-color: var(--accent); }
+  .card h2 { font-size: 15px; margin: 0; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+  .verdict { display: flex; align-items: baseline; gap: 12px; margin: 12px 0 18px; }
+  .pill { font-family: "Space Grotesk", Arial, sans-serif; font-size: 28px; font-weight: 700; padding: 4px 14px;
+          border-radius: 10px; color: white; }
+  .pct { color: var(--muted); font-size: 18px; font-variant-numeric: tabular-nums; }
+  .row { display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 10px; margin: 9px 0; font-size: 15px; }
+  .row.top { font-weight: 600; }
+  .track { height: 12px; background: #eef0ec; border-radius: 6px; overflow: hidden; }
+  .fill { height: 100%; border-radius: 6px; transition: width .25s ease; }
+  .value { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .row.top .value { color: var(--ink); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">PROGRAMMING FOR AI AND ML · USJ ESIB</div>
+    <h1>Arabizi or Not?</h1>
+    <p>Type any message and watch two character CNNs label it live. Both learned from only 15 real Mixed messages; the second also saw spliced ones.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="input">
+      <label for="msg">Your message</label>
+      <textarea id="msg">ana bl traffic, j'arrive dans 10 min</textarea>
+      <div class="examples" id="examples"></div>
+    </div>
+    <div class="banner agree" id="banner">Type a message.</div>
+    <div class="models">
+      <section class="card" id="no_splice"><h2>Without splicing</h2><div class="verdict"></div><div class="bars"></div></section>
+      <section class="card splice" id="splice"><h2>With splicing</h2><div class="verdict"></div><div class="bars"></div></section>
+    </div>
+    <footer>Imad El Murr · Jason Bader — models loaded from their PyTorch checkpoints by a local FastAPI server.</footer>
+  </div>
+</main>
+<script>
+const NAMES = { arabic: "Arabic script", arabizi: "Arabizi", english: "English", french: "French", mixed: "Mixed" };
+const COLOUR = label => getComputedStyle(document.documentElement).getPropertyValue(`--${label}`).trim();
+const EXAMPLES = ["شو عم تعمل هلق؟", "shu 3am ta3mel hala2?", "on se voit ce soir ?",
+                  "running late, the traffic is insane", "ana bl traffic, j'arrive dans 10 min", "yalla ma3leh see you tomorrow"];
+const box = document.getElementById("msg");
+
+for (const text of EXAMPLES) {
+  const button = document.createElement("button");
+  button.textContent = text;
+  button.onclick = () => { box.value = text; run(); box.focus(); };
+  document.getElementById("examples").appendChild(button);
+}
+
+function render(id, probs) {
+  const card = document.getElementById(id);
+  const verdict = card.querySelector(".verdict"), bars = card.querySelector(".bars");
+  if (!probs) { verdict.innerHTML = ""; bars.innerHTML = ""; return null; }
+  const top = Object.keys(probs).reduce((a, b) => probs[a] >= probs[b] ? a : b);
+  verdict.innerHTML = `<span class="pill" style="background:${COLOUR(top)}">${NAMES[top]}</span>  <span class="pct">${(probs[top] * 100).toFixed(1)}%</span>`;
+  if (!bars.children.length) {
+    bars.innerHTML = Object.keys(NAMES).map(label =>
+      `<div class="row" data-label="${label}"><span>${NAMES[label]}</span>
+         <div class="track"><div class="fill" style="background:${COLOUR(label)}"></div></div>
+         <span class="value"></span></div>`).join("");
+  }
+  for (const row of bars.children) {
+    const label = row.dataset.label;
+    row.classList.toggle("top", label === top);
+    row.querySelector(".fill").style.width = (probs[label] * 100) + "%";
+    row.querySelector(".value").textContent = (probs[label] * 100).toFixed(1) + "%";
+  }
+  return top;
+}
+
+async function run() {
+  const banner = document.getElementById("banner");
+  try {
+    const response = await fetch("/predict", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: box.value }) });
+    const data = await response.json();
+    const a = render("no_splice", data.no_splice), b = render("splice", data.splice);
+    if (!a) { banner.className = "banner agree"; banner.textContent = "Type a message."; }
+    else if (a === b) { banner.className = "banner agree"; banner.textContent = `Both models say ${NAMES[a]}.`; }
+    else { banner.className = "banner disagree";
+           banner.textContent = `The models disagree: ${NAMES[a]} without splicing, ${NAMES[b]} with splicing.`; }
+  } catch (error) {
+    banner.className = "banner disagree";
+    banner.textContent = "The server is not responding. Start it with: uvicorn demo.server:app --port 8000";
+  }
+}
+
+let timer;
+box.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 150); });
+run();
+</script>
+</body>
+</html>

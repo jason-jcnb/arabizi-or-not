@@ -1,0 +1,579 @@
+id,text,label,prompt_tag,writer
+1,Ya jason taffe lchauf eau,mixed,arabizi,vol_05
+2,Taffe l azan,arabizi,arabizi,vol_06
+3,Taffe el azan,arabizi,arabizi,vol_10
+4,please tafe may el sokhne,mixed,arabizi,vol_15
+5,Tfi l2azan plz,mixed,arabizi,vol_23
+6,M3alme tfi l 2azan,arabizi,arabizi,vol_28
+7,How much does this hat costs,english,english,vol_05
+8,How much does it cost?,english,english,vol_06
+9,How much does it cost,english,english,vol_10
+10,how much does it cost,english,english,vol_15
+11,How much does it cost?,english,english,vol_23
+12,How much does this cost please,english,english,vol_28
+13,La queue est très longue,french,french,vol_05
+14,La file est longue,french,french,vol_06
+15,La qeueue est trôs loint mais qu'est ce que c'est ça,french,french,vol_28
+16,J'ai oublier mes clè a la maison,french,french,vol_05
+17,J'ai laisser mes cles dedans,french,french,vol_06
+18,J'ai oublié les clés,french,french,vol_23
+19,J'ai oublié mes clés à la maison,french,french,vol_28
+20,Sorry for the late reply,english,english,vol_05
+21,Sorry for my late reply,english,english,vol_06
+22,Sorry for the late reply,english,english,vol_10
+23,sorry for the late reply,english,english,vol_15
+24,Sorry for the late reply,english,english,vol_23
+25,Im sorry i'm late,english,english,vol_28
+26,Venez on part a la plage ce weekend,french,french,vol_05
+27,Je vous invite ce week-end a la montagne,french,french,vol_06
+28,Voulais vous allez à la ́montagne ?,french,french,vol_23
+29,Allé les gars ont vàs à la plage cètte journée,french,french,vol_28
+30,I'm in the first floor,english,english,vol_05
+31,Im in 3rd floor,english,english,vol_06
+32,Go down -1,english,english,vol_10
+33,i'm on the 10th floor,english,english,vol_15
+34,I am on the 4th floor,english,english,vol_23
+35,Im on the second floor,english,english,vol_28
+36,شو بدكن تتلبو,arabic,arabic,vol_05
+37,شو بدكن تطلبو,arabic,arabic,vol_06
+38,Ta3a netle2a a 7 heure,mixed,mixed,vol_05
+39,Rah nelta2a à 8h le soir ok?,mixed,mixed,vol_06
+40,On se voit aya se3a ?,mixed,mixed,vol_10
+41,tpeux al 3,mixed,mixed,vol_15
+42,Khallina nelta2a à 4 heure,mixed,mixed,vol_23
+43,Sadi2e js72h à qu'elle heure ont se voít,mixed,mixed,vol_28
+44,Ma3le btontor,arabizi,arabizi,vol_05
+45,M2akhara di2ten,arabizi,arabizi,vol_06
+46,Rah et2akhar chwe,arabizi,arabizi,vol_10
+47,sorry bro meakhara shwe,arabizi,arabizi,vol_15
+48,T2a5art 3a rfi2e bro,arabizi,arabizi,vol_23
+49,M2akhar 3al maw3ad taba3na,arabizi,arabizi,vol_28
+50,Lek b3atle l location,mixed,mixed,vol_05
+51,B3atle l location taba3ak please,mixed,mixed,vol_06
+52,Please baatle ur location,mixed,mixed,vol_10
+53,Can you please tebaatle your location,mixed,mixed,vol_15
+54,Please b3atle your location,mixed,mixed,vol_23
+55,B3atle your location please,mixed,mixed,vol_28
+56,Ca va aller mon chouchou,french,french,vol_05
+57,Ca va tout passera,french,french,vol_06
+58,Mais ça ne fait rien,french,french,vol_28
+59,Leyko chabeb liom meeting 3al 9 eh?,mixed,mixed,vol_05
+60,B teb3atle link l meeting please,mixed,mixed,vol_06
+61,Fik tebaatle el link,mixed,mixed,vol_10
+62,this is the meeting link pls foute as soon as u can,mixed,mixed,vol_15
+63,Hayde link Lmeeting,mixed,mixed,vol_23
+64,Sadi2e hayda link our meeting today,mixed,mixed,vol_28
+65,Wlak kbir wle,arabizi,arabic,vol_05
+66,مبروووك,arabic,arabic,vol_06
+67,Ana ktir madghout,arabizi,arabizi,vol_05
+68,Mwattara ktirr,arabizi,arabizi,vol_06
+69,Ktir madghuta,arabizi,arabizi,vol_10
+70,teebit nafsite,arabizi,arabizi,vol_15
+71,Ana mwattar,arabizi,arabizi,vol_23
+72,M3alim mwatar ktir ana,arabizi,arabizi,vol_28
+73,دءلي بعد شوي,arabic,arabic,vol_05
+74,دقلي بس تفضى,arabic,arabic,vol_06
+75,I would like to book a table for tonight at 7 please,english,english,vol_05
+76,I want to book a table for 2 at 10pm please,english,english,vol_06
+77,I would like to book a table,english,english,vol_10
+78,Hi can i please make a reservation for tonight?,english,english,vol_15
+79,I would like to book a table please,english,english,vol_23
+80,I wanna book a table for 6 please,english,english,vol_28
+81,Bi aya saff?,arabizi,arabizi,vol_05
+82,B iya saff a3adin,arabizi,arabizi,vol_06
+83,Bi aya saf?,arabizi,arabizi,vol_10
+84,aya ouda l saf,arabizi,arabizi,vol_15
+85,Bi 2aya 2ouda lsaf,arabizi,arabizi,vol_23
+86,Aya ouda safna liom m3alim,arabizi,arabizi,vol_28
+87,Leyk khayye cheftelle lphone charger taba3e?,mixed,mixed,vol_05
+88,Hada chef l charger taba3e,mixed,mixed,vol_06
+89,Hadan chef my charger ?,mixed,mixed,vol_10
+90,hadan shafle my charger,mixed,mixed,vol_15
+91,Hada chafle my charger,mixed,mixed,vol_23
+92,Asdika2e 7ada chef my charger,mixed,mixed,vol_28
+93,بتعطيني الميل تبعك بليز,arabic,arabic,vol_06
+94,علقان بلعجقة,arabic,arabic,vol_01
+95,3el2en bel 3aj2a,arabizi,arabic,vol_16
+96,انا عالق بالزحمة,arabic,arabic,vol_17
+97,في عجقة سير,arabic,arabic,vol_22
+98,Je travaille de chez moi aujourd'huit,french,french,vol_01
+99,Je travail a la maison,french,french,vol_16
+100,Je travaille de chez moi aujourd'hui,french,french,vol_17
+101,Je travaille à distance,french,french,vol_22
+102,Je vais  travailler en ligne aujourdhui,french,french,vol_24
+103,Je travail de chez moi aujoud'hui,french,french,vol_27
+104,Je peux prendre ta voirture ce soir,french,french,vol_01
+105,Je veux prender la voiture aujourdhui,french,french,vol_16
+106,Puis-je emprunter la voiture ce soir?,french,french,vol_17
+107,Je peux prendre ta voiture,french,french,vol_22
+108,Je peux prender la voiture?,french,french,vol_24
+109,Puis-je emprunter la voiture ce soir?,french,french,vol_27
+110,Plus vite,french,french,vol_16
+111,Dépëche-toi soeur,french,french,vol_17
+112,Plus vite,french,french,vol_24
+113,"Soeur, depêche toi",french,french,vol_27
+114,The weather is shit today,english,english,vol_01
+115,The weather looks shitty today,english,english,vol_03
+116,This weather sucks,english,english,vol_16
+117,It's freezing outside,english,english,vol_17
+118,The weather is shit,english,english,vol_22
+119,The weather is shit again heh,english,english,vol_24
+120,This weather is absolutely ridiculous,english,english,vol_27
+121,Chabeb ma tenso l projet liom,mixed,mixed,vol_01
+122,Ma tenso notre projet pour demain,mixed,mixed,vol_03
+123,Ma tensors arrab deadline el project,mixed,mixed,vol_16
+124,Ma tenso t2admo l projet bh date,mixed,mixed,vol_17
+125,Ma tenso l projet jeudi,mixed,mixed,vol_22
+126,Guys arrab el deadline,mixed,mixed,vol_24
+127,Ya jame3a ma tenso le projet la bkra,mixed,mixed,vol_27
+128,Min jeye 8er chez toi,mixed,mixed,vol_01
+129,Min autres jeyin?,mixed,mixed,vol_03
+130,Min 8er jeye,arabizi,mixed,vol_16
+131,Qui vient maana kamen,mixed,mixed,vol_17
+132,Min jeye kamen,arabizi,mixed,vol_22
+133,Min 8er jeye,arabizi,mixed,vol_24
+134,Qui autres jeye kamen,mixed,mixed,vol_27
+135,إرسال الجامعة زبّال,arabic,arabic,vol_01
+136,الوظيفي مش زابت,arabic,arabic,vol_16
+137,الانترنت في الجامعة مش شغال,arabic,arabic,vol_17
+138,ارسال زبالة,arabic,arabic,vol_22
+139,Hala2 ba3dne we3e,arabizi,arabizi,vol_01
+140,Ba3dne we3e,arabizi,arabizi,vol_03
+141,Halla2 w3it,arabizi,arabizi,vol_16
+142,Baadne we3e,arabizi,arabizi,vol_17
+143,Ba3dne we3e,arabizi,arabizi,vol_22
+144,Halla2 w3it,arabizi,arabizi,vol_24
+145,Ba3dne we3e,arabizi,arabizi,vol_27
+146,I'm home now,english,english,vol_01
+147,I arrived safely,english,english,vol_03
+148,I arrived safely,english,english,vol_16
+149,I arrived savely don't worry,english,english,vol_17
+150,I arrived at the resto,english,english,vol_22
+151,Wsolet be kher w salem,arabizi,english,vol_24
+152,I arrived safely,english,english,vol_27
+153,Aratna joujou,arabizi,mixed,vol_01
+154,N2ata3it el electricity,mixed,mixed,vol_03
+155,N2ata3it el kahraba,arabizi,mixed,vol_16
+156,N2ata3it l electricity,mixed,mixed,vol_17
+157,Ra7et l kahraba,arabizi,mixed,vol_22
+158,N2ata3it el kahraba,arabizi,mixed,vol_24
+159,Ba3da rayha l electricity,mixed,mixed,vol_27
+160,انا ميت جوع,arabic,arabic,vol_01
+161,جوعان كةير,arabic,arabic,vol_16
+162,انا جعان كتير,arabic,arabic,vol_17
+163,J'ai plus de batterie,french,french,vol_01
+164,Mon mobile est mort,french,french,vol_16
+165,Mon telephone n'a presque plus de batterie,french,french,vol_17
+166,Mon telephone est,french,french,vol_22
+167,Mon mobile est mort,french,french,vol_24
+168,Mon telephone va bientot s'etteindre,french,french,vol_27
+169,I'll be home late,english,english,vol_01
+170,I'll be home late,english,english,vol_03
+171,I'll be home late,english,english,vol_16
+172,I'm coming late tonight,english,english,vol_17
+173,I'll be home late,english,english,vol_22
+174,I'll be home late,english,english,vol_24
+175,I'm gonna be late,english,english,vol_27
+176,ارسال خرا ليوم,arabic,arabic,vol_01
+177,الانترنت كتير بطيء اليوم,arabic,arabic,vol_17
+178,3am mout😂😂😂,arabizi,arabizi,vol_01
+179,Ma 3am be2dir wa2if dehek,arabizi,arabizi,vol_03
+180,Mich 3am be2dir wa2if dehek,arabizi,arabizi,vol_16
+181,Mech edir wa2if dehek,arabizi,arabizi,vol_17
+182,3am mout😂😂,arabizi,arabizi,vol_22
+183,Ma 3am fine wa2if dehek,arabizi,arabizi,vol_24
+184,Mech edir wa2if dehek,arabizi,arabizi,vol_27
+185,Mec 7dar Code geass ya kbir ma btendam,mixed,mixed,vol_01
+186,Bonsahak be ce film,mixed,mixed,vol_03
+187,Bonsahak tohdar hel mousalsal,arabizi,mixed,vol_16
+188,Je te conseil tohdar Friends,mixed,mixed,vol_17
+189,Lezem te7dar code geass,arabizi,mixed,vol_22
+190,Hdar hal series moukhife,mixed,mixed,vol_24
+191,Je te conseil tohdar Money Heist,mixed,mixed,vol_27
+192,3end l ge,arabizi,arabizi,vol_01
+193,Ana be beit jad,arabizi,arabizi,vol_03
+194,Ana be beit Zahra,arabizi,arabizi,vol_16
+195,Ana aand joe,arabizi,arabizi,vol_17
+196,Ana 3end jayce,arabizi,arabizi,vol_22
+197,Ana 3end jad,arabizi,arabizi,vol_24
+198,Ana 3and jad,arabizi,arabizi,vol_27
+199,5 mins and i'm here,english,english,vol_01
+200,I'll be there in 5 minutes,english,english,vol_03
+201,I'll be there in 5 minutes,english,english,vol_16
+202,I'll be there in 5minutes,english,english,vol_17
+203,I'll be here in like 5,english,english,vol_22
+204,I'll be there in 5 minutes,english,english,vol_24
+205,I'll be there in 5mins,english,english,vol_27
+206,Edde l dollar liom,mixed,arabizi,vol_01
+207,Addech el dollar lyom,mixed,arabizi,vol_03
+208,Adde el dollar lyom,mixed,arabizi,vol_16
+209,Ade l dollar lyom,mixed,arabizi,vol_17
+210,Edde se3r l sarf,arabizi,arabizi,vol_22
+211,Adde el dollars lyom,mixed,arabizi,vol_24
+212,Ade se3r l sarf lyom,arabizi,arabizi,vol_27
+213,Je suis d'accord,french,french,vol_17
+214,Je suis d'accord,french,french,vol_27
+215,Dafa3et 50 dollar ta echtre headphones,mixed,mixed,vol_03
+216,Dafaaet 100$ ha2 airfryer,mixed,mixed,vol_17
+217,Dafa3et around 50$,mixed,mixed,vol_27
+218,فيك تنصحني بميكانيكي,arabic,arabic,vol_17
+219,ممكن نلتقي بغير نهار,arabic,arabic,vol_17
+220,3emil extend Lal deadline?,mixed,mixed,vol_03
+221,Madado chi l deadline?,mixed,mixed,vol_17
+222,Madado chi l deadline,mixed,mixed,vol_27
+223,I'm proud of you,english,english,vol_03
+224,Good job I'm so proud of you,english,english,vol_17
+225,I'm so proud of you,english,english,vol_27
+226,Ana hone bro,arabizi,arabizi,vol_03
+227,Weynak khaye,arabizi,arabizi,vol_17
+228,Weynik halas,arabizi,arabizi,vol_27
+229,ممكن طعمي انت البسة,arabic,arabic,vol_17
+230,Are you free tonight?,english,english,vol_03
+231,Are you free tonight?,english,english,vol_17
+232,Are you free tonight,english,english,vol_27
+233,Je m'ennuie,french,french,vol_17
+234,Je m'ennuie,french,french,vol_27
+235,Nchallah ta3moul mnih bel exam good luck,mixed,arabizi,vol_03
+236,Bl touwfi2,arabizi,arabizi,vol_17
+237,Mwafa2 bro,arabizi,arabizi,vol_27
+238,Send me yesterday's notes,english,english,vol_03
+239,Can I have yesterday's notes,english,english,vol_17
+240,Can you send me yesterday's notes?,english,english,vol_27
+241,Hahahahaha mniha,arabizi,mixed,vol_03
+242,AHAHAHAHAHHA mniha,arabizi,mixed,vol_27
+243,Akid rah koun honik,arabizi,arabizi,vol_03
+244,Rah koun honik,arabizi,arabizi,vol_17
+245,Jeye akid,arabizi,arabizi,vol_27
+246,Y a t-il une pharmacie ouverte prêt d'ici,french,french,vol_17
+247,Y a-t-il une pharmacie ouverte pres d'ici,french,french,vol_27
+248,I won't be able to attend today's claas,english,english,vol_27
+249,Peux-tu me garder une place,french,french,vol_27
+250,Bn8 hayete,arabizi,arabizi,vol_27
+251,Quelqu'un commence a me taper sur les nerfs,french,french,vol_27
+252,Ktir mhamas for this weekend,mixed,mixed,vol_27
+253,Ou faites-vous this meeting,mixed,mixed,vol_27
+254,Ktirr te3ben,arabizi,arabizi,vol_27
+255,Hadan bado chi mn l deken,arabizi,arabizi,vol_27
+256,Where are you at?,english,english,vol_27
+257,I miss you so much,english,english,vol_27
+258,Peux-tu m'apporter le sac avec toi,french,french,vol_27
+259,Maalech btsir,arabizi,arabizi,vol_02
+260,i know ma ken ahla nhar w you're tired w nshalla boukra bi koun ahsan. lmk iza fie se3id b chi,mixed,arabizi,vol_08
+261,"hi hobe kifak mw3le betsir bi a7sn l 3iyal , khyra bi ghyra kifak enta mnih? kelo tmm?",arabizi,arabizi,vol_12
+262,ma te3tal hamm,arabizi,arabizi,vol_13
+263,Rawe2a ya m3alem,arabizi,arabizi,vol_18
+264,Rawe2a ya kbir,arabizi,arabizi,vol_20
+265,هل رايت شاحن جوالي؟,arabic,arabic,vol_02
+266,hada chef chargeure?,mixed,arabic,vol_08
+267,هل اخذت الشاحن ؟,arabic,arabic,vol_12
+268,Hada chafle l chargeur,mixed,arabic,vol_18
+269,حدا شاف الشرجور,arabic,arabic,vol_20
+270,Ana mwattar,arabizi,arabizi,vol_02
+271,eemle stress la boukra,mixed,arabizi,vol_08
+272,3etlen ham sheghel bi sheghel,arabizi,arabizi,vol_12
+273,ana madghout boukra,arabizi,arabizi,vol_13
+274,Ma ele jlede rou7 bkra,arabizi,arabizi,vol_18
+275,Ma ele nafes 3a bkra,arabizi,arabizi,vol_20
+276,ارسل لي موقعك موفعك سوف آتي اين ما كنت,arabic,arabic,vol_02
+277,b3atle el location,mixed,arabic,vol_08
+278,b3atle location ya kbir,mixed,arabic,vol_12
+279,B3atle location waynak,mixed,arabic,vol_18
+280,بعتلي موقعك,arabic,arabic,vol_20
+281,Je veux reserver une table,french,french,vol_02
+282,Svp réserver une table pour 2,french,french,vol_08
+283,je veux la table qui est au coins a cote de la miroire,french,french,vol_12
+284,je voudrai reserver une table,french,french,vol_13
+285,Kol aand Sandwich w noss,mixed,arabizi,vol_02
+286,bchil swiss butter,mixed,arabizi,vol_08
+287,blaze ya kbir atyab akel,arabizi,arabizi,vol_12
+288,l recommendation taba3e jabbour,mixed,arabizi,vol_13
+289,Wen badna nekol,arabizi,arabizi,vol_18
+290,Betchilo nrou7 sanyour,arabizi,arabizi,vol_20
+291,دفاع فاتورة الكهرباء,arabic,arabic,vol_02
+292,ادفع الفاتورة,arabic,arabic,vol_12
+293,Fik tedfa3 l ishtirak,arabizi,arabic,vol_18
+294,ما تنسى تدفع الإشتراك,arabic,arabic,vol_20
+295,I got a 91 out of a 100,english,english,vol_02
+296,I got 23/100,english,english,vol_08
+297,"i got 20/20 bro ,congrat me",english,english,vol_12
+298,I got 89/100,english,english,vol_13
+299,Edei jebet 3al fahes,arabizi,english,vol_18
+300,I had 100 over 100 on the exam,english,english,vol_20
+301,on se rencontre qd pour le projet?,french,french,vol_08
+302,quand on va se rencontrer pour le projet,french,french,vol_13
+303,Wen badna ne23od kermel l projet,arabizi,french,vol_18
+304,je suis desolé de le savoir,french,french,vol_13
+305,Je suis desolé,french,french,vol_20
+306,I am a bit late jeye now,mixed,mixed,vol_02
+307,m2akara shwe,arabizi,mixed,vol_08
+308,ana t2a55art ktiir,arabizi,mixed,vol_13
+309,Ma ha la7e2kon,arabizi,mixed,vol_18
+310,I am going to be مأخر,mixed,mixed,vol_20
+311,Don't forget to lock the door,english,english,vol_02
+312,lock the door,english,english,vol_08
+313,please do not forget to close the door,english,english,vol_12
+314,don't forget to lock the door,english,english,vol_13
+315,Saker l beb enta w felel,arabizi,english,vol_18
+316,Please close the door,english,english,vol_20
+317,Dans quelle ouda l saf,mixed,mixed,vol_02
+318,aya salle el saff?,mixed,mixed,vol_08
+319,bro bdk tru7 a la classe 17,mixed,mixed,vol_12
+320,bi ayya saf cour l chimie organique,mixed,mixed,vol_13
+321,Bi aya saf l fahes,arabizi,mixed,vol_18
+322,Wen l  salle des examens,mixed,mixed,vol_20
+323,c'est tellement dur,french,french,vol_08
+324,c'etait tres difficile,french,french,vol_13
+325,Ken so3eb,arabizi,french,vol_18
+326,L'examen est difficile,french,french,vol_20
+327,Emme what did you do for lunch lyom,mixed,mixed,vol_02
+328,mom shu el ghada ?,mixed,mixed,vol_08
+329,shu 3emla akel emme im very hungry,mixed,mixed,vol_12
+330,"mom, chou tab5tlilna liom",mixed,mixed,vol_13
+331,Chou tab5a 3al ghada,arabizi,mixed,vol_18
+332,Chou tab5a for lunch,mixed,mixed,vol_20
+333,b ekhir el cheri3,arabizi,arabic,vol_08
+334,Betdal marab awal bineye 3a idak l yamin,arabizi,arabic,vol_18
+335,أنا موجود في المبنى الرأيسي,arabic,arabic,vol_20
+336,I suggest we meet in bliss street,english,english,vol_02
+337,let's meet MK,english,english,vol_08
+338,"hello , do you mind to go have lunch?",english,english,vol_12
+339,lets meet in hamra,english,english,vol_13
+340,Fine nelteke bl hamra 3al 7,arabizi,english,vol_18
+341,Let us meet today at 7 in hamra,english,english,vol_20
+342,Yoww chou hal khabriye l helwe,arabizi,mixed,vol_02
+343,omgg soo happy to hear this hamdella,mixed,mixed,vol_08
+344,waw bro mnih hek sar,arabizi,mixed,vol_12
+345,congrats btestehal kell 5eir,mixed,mixed,vol_13
+346,Aywaa wahech,arabizi,mixed,vol_18
+347,Aywa aywa manak hayen,arabizi,mixed,vol_20
+348,Congrats!,english,english,vol_02
+349,congrats,english,english,vol_08
+350,congratulations bro you deserve it,english,english,vol_12
+351,congratulations,english,english,vol_13
+352,Kbirrrr ya batal njahet,arabizi,english,vol_18
+353,You did very good,english,english,vol_20
+354,Lek chefle hal war2a li 3titak hiye eza mniha,arabizi,arabizi,vol_02
+355,pls fik tchayik el cheghel,arabizi,arabizi,vol_08
+356,bro shayekle sheghle darure hbb,arabizi,arabizi,vol_12
+357,fik tchayyek 3al cheghl,arabizi,arabizi,vol_13
+358,Chefle hal cheghel,arabizi,arabizi,vol_18
+359,Chefle 3a zaw2ak,arabizi,arabizi,vol_20
+360,B3atle l link plz,mixed,arabic,vol_18
+361,call me back,english,english,vol_08
+362,call me back,english,english,vol_13
+363,De2el 3mol ma3rouf,arabizi,english,vol_18
+364,je suis au 2e,french,french,vol_08
+365,je suis au 3 eme etage,french,french,vol_13
+366,Ana 3al tane2 l 5,arabizi,french,vol_18
+367,Mesh eder metet sette,arabizi,arabic,vol_18
+368,"Je suis arrivée, j t attends dehors",french,french,vol_08
+369,je suis arrivé je vous attend dehors,french,french,vol_13
+370,Wsolet 5alesne nzal,arabizi,french,vol_18
+371,in baher hal weekend?,mixed,arabizi,vol_08
+372,btchil nrou7 3al ba7r?,arabizi,arabizi,vol_13
+373,Tla3 naamol nafas,arabizi,arabizi,vol_18
+374,im not feeling well today,english,english,vol_08
+375,I'm feeling bad today,english,english,vol_13
+376,Mkayafff,arabizi,english,vol_18
+377,taffe el azan,arabizi,mixed,vol_08
+378,taffe l chauffe eau,mixed,mixed,vol_13
+379,Tfi l may l so5ne,arabizi,mixed,vol_18
+380,Tu peux acheter du pain stp?,french,french,vol_08
+381,ammene du pain avec toi,french,french,vol_13
+382,Jib 5ebz ma3ak,arabizi,french,vol_18
+383,tol3o el aalemet?,arabizi,arabizi,vol_08
+384,tol3o k 3alemet?,arabizi,arabizi,vol_13
+385,Tol3o l 3alemet?,arabizi,arabizi,vol_18
+386,happy birthday yen3ad 3lek,mixed,arabizi,vol_08
+387,3a2bel l miyye ya bro,arabizi,arabizi,vol_13
+388,Nchalla tonbostoo,arabizi,arabizi,vol_18
+389,pls bade aazbak sandwich shawarma bala toum bala kabis,mixed,mixed,vol_08
+390,3mol ma3rouf wa7ad tawou2 w 2 chicken burger ma3 frites,mixed,mixed,vol_13
+391,B3atle tawouk w kafta,arabizi,mixed,vol_18
+392,hii is this available?,mixed,mixed,vol_08
+393,3endak headphones wirelless ?,mixed,mixed,vol_13
+394,Ba3d 3endkon menno,arabizi,mixed,vol_18
+395,please explain this to me,english,english,vol_08
+396,may you please explain for me the excercise,english,english,vol_13
+397,Faserle hal sou2el,arabizi,english,vol_18
+398,B3atle l mail taba3 l docteur,mixed,english,vol_18
+399,Betrou7 no7dar l match,arabizi,french,vol_18
+400,Fi saf bkra,arabizi,mixed,vol_18
+401,2ta3 5edne ma3ak,arabizi,mixed,vol_18
+402,Mesh aam le2e l maw2af,arabizi,arabizi,vol_18
+403,M2ayra ma3e,arabizi,mixed,vol_18
+404,Sory metet sette,mixed,french,vol_18
+405,Chou aam taamol,arabizi,arabic,vol_18
+406,B3agle hal file,mixed,arabic,vol_18
+407,Aya se3a badkon tbalsho,arabizi,english,vol_18
+408,Edeich betkalef,arabizi,french,vol_18
+409,Fi natra ekhet charmouta,arabizi,arabizi,vol_18
+410,Aya badak teje,arabizi,arabic,vol_18
+411,Nsit l mfeti7 jouwa,arabizi,arabizi,vol_18
+412,Chou badkon totlbo,arabizi,english,vol_18
+413,انا متحمس لعطلة نهاية الاسبوع,arabic,arabic,vol_07
+414,مش قادر انطر ليجي الويك إند 😍,arabic,arabic,vol_19
+415,Propose anotherbday to meet,english,english,vol_07
+416,Let's meet next tuesday,english,english,vol_11
+417,can we meet on friday instead?,english,english,vol_19
+418,Can we meet tomorrow instead of today?,english,english,vol_21
+419,Let's meet another day,english,english,vol_25
+420,Ouf chou telfen men ba3ed hal nhar l tawil,mixed,mixed,vol_07
+421,Je suis tired a lot after this long day,mixed,mixed,vol_11
+422,"je suis mort, what a long day 😩",mixed,mixed,vol_19
+423,"I am so tired, c’est trop",mixed,mixed,vol_21
+424,Je suis trop tired i can't anymore,mixed,mixed,vol_25
+425,Est ce que vous ête aujourdhui?,french,french,vol_11
+426,t’es libre ce soir ?,french,french,vol_19
+427,Est ce que vous ête aujourdhui,french,french,vol_25
+428,هل يمكنك ان تفتح الباب لاجلي,arabic,arabic,vol_07
+429,افتح الباب,arabic,arabic,vol_11
+430,فيك تفتحلي الباب؟ أنا تحت,arabic,arabic,vol_19
+431,The internet is dead,english,english,vol_07
+432,Bro my wifi is so slow I can't stand it anymore,english,english,vol_11
+433,the internet is so slow it’s taking forever to send a pic,english,english,vol_19
+434,My internet connection is very slow,english,english,vol_21
+435,The internet is so slow,english,english,vol_25
+436,Mais ou est la soleil,french,french,vol_11
+437,il va pleuvoir toute la journée ou quoi 😭,french,french,vol_19
+438,Le cejour aujourdhui c'est trop pas bon,french,french,vol_25
+439,هل سيأتي احد اخر,arabic,arabic,vol_07
+440,مين كمان جايي,arabic,arabic,vol_11
+441,مين كمان جايي؟,arabic,arabic,vol_19
+442,Je suis fièr de vous,french,french,vol_11
+443,trop fier de toi ❤️,french,french,vol_19
+444,Je suis trop fièr de vous mes chêre,french,french,vol_25
+445,Ana bi bayt rfi2e,arabizi,mixed,vol_07
+446,Maman je suis ici 3end rfi2e bi bayto,mixed,mixed,vol_11
+447,"ana 3and Rami, je te rappelle après",mixed,mixed,vol_19
+448,Ou est tu? Ana chez Marc ta3a,mixed,mixed,vol_21
+449,Ana 3ende môn amis,mixed,mixed,vol_25
+450,Yalla khalsouna ente w houwe,arabizi,arabizi,vol_07
+451,اسرع ولاك,arabic,arabizi,vol_11
+452,yalla ya khayye sta3jil ta2akharna,arabizi,arabizi,vol_19
+453,Yalla khallesna ta3a,arabizi,arabizi,vol_21
+454,Yalla3 ya khaye khalesna asra33,arabizi,arabizi,vol_25
+455,Ba3edne 2eyim,arabizi,mixed,vol_07
+456,M3alem ayre i just woke up,mixed,mixed,vol_11
+457,"sorry ma reddet, just woke up 😅",mixed,mixed,vol_19
+458,"Malla nawme ya bro, I just woke up",mixed,mixed,vol_21
+459,Hala2 w3it not too long ago,mixed,mixed,vol_25
+460,My part is finished,english,english,vol_07
+461,I just finished my part of the work,english,english,vol_11
+462,"just finished my part, check it when u can",english,english,vol_19
+463,My part is done,english,english,vol_21
+464,I finished my part of the work,english,english,vol_25
+465,The wifi at my university is not working,english,english,vol_07
+466,The wifi is not working at university,english,english,vol_11
+467,is the wifi down at uni or is it just me?,english,english,vol_19
+468,Wifi isn’t working at university,english,english,vol_21
+469,The wifi at university isn't working,english,english,vol_25
+470,3meltelle bel 2a3sab,arabizi,arabizi,vol_07
+471,Ya zalame this guy za3ajne l 3ama ma at2al dammo,mixed,arabizi,vol_11
+472,3am ye7ro2le a3sabe hal zalame,arabizi,arabizi,vol_19
+473,Tala3le daghte rah oderbo,arabizi,arabizi,vol_21
+474,L3ama hayda 3assabne yel3an chaklo,arabizi,arabizi,vol_25
+475,Tosba7 3a khayr,arabizi,mixed,vol_07
+476,Bonsoir m3alme,mixed,mixed,vol_11
+477,"bonne nuit, mne7ke bukra ❤️",mixed,mixed,vol_19
+478,"Bonne nuit, men choufak bi kheir",mixed,mixed,vol_21
+479,Bonné nuit ya m3alim,mixed,mixed,vol_25
+480,Jib chi ma3ak,arabizi,arabizi,vol_07
+481,Sadi2e jib hayda l kteb ma3ak enta w jeye,arabizi,arabizi,vol_11
+482,jib ma3ak 2aninet may eza fik,arabizi,arabizi,vol_19
+483,Jib kam gharad enta w jeye,arabizi,arabizi,vol_21
+484,M3alim jib ma3ak li ttafa2na 3le,arabizi,arabizi,vol_25
+485,J'arrivera en 5 minutes,french,french,vol_11
+486,j’arrive dans 5 min,french,french,vol_19
+487,3am dewim men l bayt,arabizi,arabizi,vol_07
+488,Estez ana liom 3am bechteghel from home,mixed,arabizi,vol_11
+489,"saba7 el kheir, lyom ra7 eshteghel men l bet",arabizi,arabizi,vol_19
+490,Aam echteghel men l bet lyom,arabizi,arabizi,vol_21
+491,Ana ra7 echteghil men bayte3 liom,arabizi,arabizi,vol_25
+492,جيد ويحرأ ديبك,arabic,arabic,vol_07
+493,ههههههههههههه,arabic,arabic,vol_11
+494,ههههههه رجعت حضرتو شي خمس مرات 😂😂,arabic,arabic,vol_19
+495,Yen3ad 3lek mon frère,mixed,mixed,vol_04
+496,3a2bel el 100,arabizi,mixed,vol_09
+497,Yen3ad 3lek mon chère,mixed,mixed,vol_14
+498,joyeux anniv ya albe 3a2bel l miye ❤️,mixed,mixed,vol_26
+499,هل هذه موجودة؟,arabic,arabic,vol_04
+500,مرحبا بعد في من هالقميص بالأسود؟,arabic,arabic,vol_26
+501,I can't find a spot pour ma voiture,mixed,mixed,vol_04
+502,I couldn't find it,english,mixed,vol_09
+503,I cant find quelqu'un pour mètre ma voiture,mixed,mixed,vol_14
+504,ça fait 10 min que je tourne and i still cant find a spot 😭,mixed,mixed,vol_26
+505,Chefelna hayda si elle est bonne,mixed,mixed,vol_04
+506,fik tchayeka,arabizi,mixed,vol_09
+507,Chefelna hayde ya m3alem est ce qu'elle est bonne,mixed,mixed,vol_14
+508,fik tchouf iza 7alle mazbout? jsuis pas sûr de la dernière partie,mixed,mixed,vol_26
+509,ça commence à quelle heure déjà ?,french,french,vol_26
+510,بكرا عنا محاضرة ولا لغاها الدكتور؟,arabic,arabic,vol_26
+511,انا ناطرك,arabic,arabizi,vol_04
+512,natrak barra,arabizi,arabizi,vol_09
+513,لقد وصلت,arabic,arabizi,vol_14
+514,wselet ana barra 3am natrak,arabizi,arabizi,vol_26
+515,4th building,english,english,vol_04
+516,in this building,english,english,vol_09
+517,I'm in the second building,english,english,vol_14
+518,"im in the building right above the bakery, the one with the blue door",english,english,vol_26
+519,Ta3o ne7dar hal moubarat sawa,arabizi,arabizi,vol_04
+520,baddak to7dar hal match ma3e,mixed,arabizi,vol_09
+521,shu ra2yak teje 3ande mne7dar l match sawa lyom?,arabizi,arabizi,vol_26
+522,How are u doing,english,english,vol_04
+523,how are you doing,english,english,vol_09
+524,How are u doing man,english,english,vol_14
+525,heyy how u doing? havent heard from u in a while,english,english,vol_26
+526,tu peux m’expliquer le 2e exo stp j’ai rien compris,french,french,vol_26
+527,Ma3le khaye bet sir keep your head up,mixed,mixed,vol_04
+528,basita boukra best a7san,mixed,mixed,vol_09
+529,Ma3le khaye it happens,mixed,mixed,vol_14
+530,"ba3ref ade ken nharak sa3eb, im here if u wanna talk",mixed,mixed,vol_26
+531,ماما شو طابخة اليوم؟,arabic,arabic,vol_26
+532,بأي قاعة عنا هلأ؟,arabic,arabic,vol_26
+533,Ne7na bel tabe2 l rabe3,arabizi,arabizi,vol_04
+534,tabi2 el temin,arabizi,arabizi,vol_09
+535,ne7na bel tabe2 l telet 3al yamin,arabizi,arabizi,vol_26
+536,vous voulez commander quoi les gars ?,french,french,vol_26
+537,Bade e7joz tawle 3endkoun la bokra 3achiye,arabizi,arabizi,vol_04
+538,bade tawle la 17,arabizi,arabizi,vol_09
+539,mar7aba fine e7joz tawle la 4 lyom 3al 9?,arabizi,arabizi,vol_26
+540,on se retrouve à hamra vers 7h ?,french,french,vol_26
+541,U made my dayyyy,english,english,vol_04
+542,you made my day,english,english,vol_09
+543,U made my dayyyy,english,english,vol_14
+544,stoppp u just made my day 😂,english,english,vol_26
+545,Haa anyone seen my charger?,english,english,vol_04
+546,anyone has seen my charger,english,english,vol_09
+547,Has anyone seen my charger,english,english,vol_14
+548,has anyone seen my charger? i left it on the couch,english,english,vol_26
+549,فيك تمرق تاخدني معك عالطريق؟,arabic,arabic,vol_26
+550,oublie pas de fermer la porte à clé en sortant,french,french,vol_26
+551,كتير متوتر مش عم بقدر ركز بشي,arabic,arabic,vol_26
+552,shu ra2ykon nekol 3and l ba7er? i know a really good place b sour,mixed,mixed,vol_26
+553,shu hal emti7an ya zalame wala sou2al metel ma 7allayna,arabizi,arabizi,vol_26
+554,jib ma3ak rabtet khebez w enta jeye,arabizi,arabizi,vol_26
+555,نزلوا الgrades ولا بعد؟,mixed,mixed,vol_26
+556,bravooo t’as réussi ton exam 🥳 trop content pour toi,french,french,vol_26
+557,hey can u send me the updated file when u get a sec?,english,english,vol_26
+558,طفي السخان إذا بعده شغال,arabic,arabic,vol_26
+559,sakaret l beb w my keys are still inside 🤦🏻‍♂️,mixed,mixed,vol_26
+560,adde se3ra hayde?,arabizi,arabizi,vol_26
+561,can u drop ur location here pls,english,english,vol_26
+562,here’s the link for our meeting,english,english,vol_26
+563,j’ai eu 16/20 au final et toi ?,french,french,vol_26
+564,sorry bro something came up i cant make it tonight 😕,english,english,vol_26
+565,عنجد؟؟ يااا مبروك كتير فرحتلك ❤️,arabic,arabic,vol_26
+566,رح اتأخر شي ربع ساعة بلّشوا بلايي,arabic,arabic,vol_26
+567,tu me rappelles quand tu peux stp ?,french,french,vol_26
+568,ktir z3elet bas sme3et l khabar ya khayye,arabizi,arabizi,vol_26
+569,la queue est interminable ba3dne ma t7arraket men nos se3a,mixed,mixed,vol_26
+570,مرحبا بدي سندويشتين شاورما دجاج وحدة بلا كبيس، في توصيل؟,arabic,arabic,vol_26
+571,min 3ando jlede nenzal 3al ba7er this weekend?,mixed,mixed,vol_26
+572,dont forget to pay the generator bill today,english,english,vol_26
+573,مش عارف ليش انا so nervous about tomorrow,mixed,mixed,vol_26
+574,ma te2ekhzne 3al rad l met2akher halla2 shefet l rasayel,arabizi,arabizi,vol_26
+575,lets meet at 6:30 pm by the main gate,english,english,vol_26
+576,qqn a le mail du prof ?,french,french,vol_26
+577,je me sens pas trop bien auj je vais rester chez moi,french,french,vol_26
+578,chabeb emta fina netle2a ta nechteghel 3al machrou3?,arabizi,arabizi,vol_26
