@@ -1,6 +1,7 @@
 # Arabizi or Not? Language Identification for Lebanese Code-Switched Messages
 
 Programming for AI and ML — USJ ESIB, Master in AI
+
 Jason Bader  ·  Imad El Murr
 
 A short Lebanese message is classified into one of five labels:
