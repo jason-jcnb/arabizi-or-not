@@ -85,14 +85,24 @@ Outputs in `results/`:
 
 ## Running the demo
 
-After the full run (which creates the two demo models):
-
+The two demo models are already in `results/`, so the demo runs right after installation:
 ```
 uvicorn demo.server:app --port 8000
 ```
 
 Then open http://localhost:8000 and type a message. Both CNNs were trained with only 15 real Mixed
 messages; the second one also saw spliced messages. Try "ana bl traffic, j'arrive dans 10 min".
+
+## Tests
+
+```
+pytest
+```
+
+12 unit tests: data loading, padding shapes, writer-disjoint folds, splicing, F1 by hand,
+the models and the demo checkpoints.
+
+See `DATASHEET.md` for how the data was collected, labelled and cleaned, and its limits.
 
 ## Method in brief
 
